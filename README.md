@@ -11,7 +11,8 @@
 5. `./vendor/bin/sail artisan key:generate`
 6. `./vendor/bin/sail artisan migrate:fresh --seed`
 7. `./vendor/bin/sail npm install && ./vendor/bin/sail npm run build`
-8. Uruchom w przeglądarce http://127.0.0.1:8090/
+8. `../vendor/bin/sail artisan filament:install --no-interaction`
+9. Uruchom w przeglądarce http://127.0.0.1:8090/
 
 ## Dane dostępowe
 
